@@ -1,0 +1,57 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  border-bottom: 1px solid var(--color-light-gray, #D2D2D7);
+  height: 60px;
+  background: var(--color-white, #FFFFFF);
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: stretch;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-black, #121212);
+  text-decoration: none;
+  transition: opacity 0.3s;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.nav-link:hover {
+  opacity: 0.6;
+}
+
+.nav-divider {
+  width: 1px;
+  background: var(--color-light-gray, #D2D2D7);
+}
+
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cart-count {
+  font-size: 12px;
+  color: var(--color-gray, #808080);
+}
+
+@media (max-width: 600px) {
+  .nav-link {
+    padding: 0 1rem;
+    font-size: 13px;
+  }
+}
+

@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Snowfall",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Snowfall.jpg",
+    "description": "Elegant white bouquet with seasonal flowers"
+  },
+  {
+    "id": 2,
+    "name": "Dawn's Delight",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Dawn's Delight.png",
+    "description": "Soft pastel bouquet with delicate blooms"
+  },
+  {
+    "id": 3,
+    "name": "Pink Elegance",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Pink Elegance.png",
+    "description": "Vibrant pink arrangement with lush greenery"
+  },
+  {
+    "id": 4,
+    "name": "Rustic Charm",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Rustic Charm.png",
+    "description": "Warm autumnal bouquet with rich tones"
+  },
+  {
+    "id": 5,
+    "name": "Autumn Symphony",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Autum Symphony.png",
+    "description": "Bold arrangement with fall colors"
+  },
+  {
+    "id": 6,
+    "name": "Rosy Delight",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Rosy Delight.png",
+    "description": "Beautiful roses with vibrant colors"
+  },
+  {
+    "id": 7,
+    "name": "Serenity",
+    "price": 89,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Serenity.png",
+    "description": "Peaceful arrangement with soft tones"
+  },
+  {
+    "id": 8,
+    "name": "Blue Harmony",
+    "price": 55,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Blue Harmony.png",
+    "description": "Unique blue and white bouquet"
+  },
+  {
+    "id": 9,
+    "name": "Mystical Majesty",
+    "price": 80,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Mystical Majesty.png",
+    "description": "Majestic purple and pink arrangement"
+  },
+  {
+    "id": 10,
+    "name": "Blazing Blossoms",
+    "price": 70,
+    "category": "Fresh Flowers",
+    "image": "assets/images/Blazing Blossoms.png",
+    "description": "Bold and bright orange bouquet"
+  }
+]
+

@@ -1,0 +1,25 @@
+<nav class="navbar">
+  <div class="nav-left">
+    <a routerLink="/shop" class="nav-link">Shop</a>
+    <div class="nav-divider"></div>
+    <a routerLink="/contact" class="nav-link">Contact</a>
+    <div class="nav-divider"></div>
+  </div>
+
+  <div class="nav-right">
+    <div class="nav-divider"></div>
+    @if (authService.authenticated()) {
+      <button class="nav-link" (click)="authService.logout()">Sign out</button>
+    } @else {
+      <button class="nav-link" (click)="authService.openAuthModal()">Sign in or Sign up</button>
+    }
+    <div class="nav-divider"></div>
+    <button class="nav-link cart-link" (click)="cartService.openDrawer()">
+      Cart
+      @if (cartService.totalItems() > 0) {
+        <span class="cart-count">({{ cartService.totalItems() }})</span>
+      }
+    </button>
+  </div>
+</nav>
+

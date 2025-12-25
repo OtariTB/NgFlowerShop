@@ -1,0 +1,60 @@
+@if (cartService.isDrawerOpen()) {
+  <div class="cart-backdrop" (click)="closeCart()">
+    <div class="cart-drawer" (click)="$event.stopPropagation()">
+      <div class="cart-header">
+        <h2>Shopping Cart</h2>
+        <button class="close-btn" (click)="closeCart()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      @if (cartService.isEmpty()) {
+        <div class="empty-cart">
+          <p>Your cart is empty</p>
+        </div>
+      } @else {
+        <div class="cart-items">
+          @for (item of cartService.items(); track item.flower.id) {
+            <div class="cart-item">
+              <img [src]="item.flower.image" [alt]="item.flower.name" class="item-image">
+              <div class="item-details">
+                <h3 class="item-name">{{ item.flower.name }}</h3>
+                <p class="item-quantity">Quantity ({{ item.quantity }})</p>
+                <p class="item-price">\${{ item.flower.price.toFixed(0) }}</p>
+              </div>
+              <button class="remove-link" (click)="removeItem(item.flower.id)">Remove</button>
+            </div>
+          }
+        </div>
+
+        <div class="cart-subtotal">
+          <div class="subtotal-row">
+            <span class="subtotal-label">Subtotal</span>
+            <span class="subtotal-amount">\${{ cartService.totalPrice().toFixed(2) }}</span>
+          </div>
+        </div>
+
+        <div class="gift-message-section">
+          <label for="gift-message" class="gift-label">Gift Message</label>
+          <textarea 
+            id="gift-message"
+            [(ngModel)]="giftMessage"
+            class="gift-textarea"
+            rows="4"
+            placeholder="Add a personal message..."></textarea>
+        </div>
+
+        <div class="shipping-info">
+          <p>Shipping & taxes calculated at checkout</p>
+          <p>Free standard shipping within Kyiv</p>
+        </div>
+
+        <button class="checkout-btn" (click)="checkout()">
+          CHECK OUT
+        </button>
+      }
+    </div>
+  </div>
+}

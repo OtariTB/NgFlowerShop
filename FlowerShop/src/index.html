@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kyiv LuxeBouquets® - Flower Delivery</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover uniquely crafted bouquets and gifts for any occasion. Spread joy with our online flower delivery service in Kyiv.">
+  <meta name="keywords" content="flowers, bouquets, flower delivery, Kyiv, plants, candles, gifts">
+  <meta name="theme-color" content="#121212">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <!-- Gilroy Font -->
+  <style>
+    @font-face {
+      font-family: 'Gilroy';
+      src: url('https://fonts.cdnfonts.com/css/gilroy-bold') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Gilroy';
+      src: local('Gilroy-Regular'), local('Gilroy Regular');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Gilroy';
+      src: local('Gilroy-Medium'), local('Gilroy Medium');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Gilroy';
+      src: local('Gilroy-SemiBold'), local('Gilroy SemiBold');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+  <link href="https://fonts.cdnfonts.com/css/gilroy-bold" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root>
+    <style>
+      .app-loading {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #fff;
+        z-index: 9999;
+      }
+      .app-loading .brand {
+        font-family: 'Gilroy', sans-serif;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #121212;
+        margin-bottom: 2rem;
+      }
+      .app-loading .loader {
+        width: 40px;
+        height: 1px;
+        background: #D2D2D7;
+        position: relative;
+        overflow: hidden;
+      }
+      .app-loading .loader::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 40%;
+        background: #121212;
+        animation: loading 1s ease-in-out infinite;
+      }
+      @keyframes loading {
+        0% { left: -40%; }
+        100% { left: 100%; }
+      }
+    </style>
+    <div class="app-loading">
+      <div class="brand">Kyiv LuxeBouquets<sup style="font-size: 0.5em;">®</sup></div>
+      <div class="loader"></div>
+    </div>
+  </app-root>
+</body>
+</html>

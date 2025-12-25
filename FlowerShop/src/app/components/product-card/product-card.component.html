@@ -1,0 +1,58 @@
+<div class="product-card" appHighlight highlightScale="1.03">
+  @if (flower.badge) {
+    <span class="badge" [class]="flower.badge">
+      @if (flower.badge === 'bestseller') {
+        <span class="material-symbols-outlined">star</span> Bestseller
+      } @else if (flower.badge === 'new') {
+        <span class="material-symbols-outlined">auto_awesome</span> New
+      } @else {
+        <span class="material-symbols-outlined">sell</span> Sale
+      }
+    </span>
+  }
+  
+  <div class="image-container">
+    <img [src]="flower.image" [alt]="flower.name" loading="lazy">
+    <div class="image-overlay">
+      <button class="quick-view-btn">Quick View</button>
+    </div>
+  </div>
+
+  <div class="card-content">
+    <span class="category">{{ flower.category }}</span>
+    <h3 class="name">{{ flower.name }}</h3>
+    
+    <div class="rating">
+      <span class="stars">
+        @for (star of [1, 2, 3, 4, 5]; track star) {
+          <span class="material-symbols-outlined star" [class.filled]="star <= flower.rating">star</span>
+        }
+      </span>
+      <span class="reviews">({{ flower.reviews }})</span>
+    </div>
+
+    <div class="price-row">
+      <div class="prices">
+        <span class="current-price">\${{ flower.price.toFixed(2) }}</span>
+        @if (flower.originalPrice) {
+          <span class="original-price">\${{ flower.originalPrice.toFixed(2) }}</span>
+        }
+      </div>
+    </div>
+
+    <button 
+      class="add-to-cart-btn" 
+      appButtonRipple
+      [class.in-cart]="isInCart"
+      (click)="addToCart()">
+      @if (isInCart) {
+        <span class="material-symbols-outlined">check</span>
+        In Cart
+      } @else {
+        <span class="material-symbols-outlined">shopping_cart</span>
+        Add to Cart
+      }
+    </button>
+  </div>
+</div>
+
